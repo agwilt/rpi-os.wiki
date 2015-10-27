@@ -1,1 +1,1 @@
-**Wiki**: [[Home]] | [[Constants]] | [[Functions]]               **Other**: [Repository](../)
+**Wiki**: [[Home]] | [[Constants]] | [[Functions]] **Other**: [Repository](../)
