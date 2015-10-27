@@ -1,8 +1,5 @@
 ## Status: Completed
 
-### gpio_baseaddress:
-* Puts GPIO_BASE in r0
-
 ## Status: Planned
 
 ### gpio_setmode:
