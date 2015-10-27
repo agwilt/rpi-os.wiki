@@ -20,11 +20,16 @@ General information:
   * _r1_ is the state (1:set, 0:clr)
 * Outputs: none
 
-### Misc
+### System Timer
 **`sleep`:**
 * Wait for a bit.
 * Inputs:
   * _r0_ is the number to count down from (TODO: change this to seconds)
+
+**`st_get_timestamp`:**
+* Get the current timestamp (from ST_CS) and put it in r0 and r1
+* Inputs: none
+* Outputs: timestamp in r0 and r1
 
 ## Status: Planned
 * A better sleep function that sleeps for *n* microseconds
