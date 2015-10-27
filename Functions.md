@@ -27,3 +27,4 @@ General information:
   * _r0_ is the number to count down from (TODO: change this to seconds)
 
 ## Status: Planned
+* A better sleep function that sleeps for *n* microseconds
