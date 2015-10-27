@@ -1,1 +1,2 @@
-TODO: Make useful sidebar
+[[Functions]]
+[[Constants]]
