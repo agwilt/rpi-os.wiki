@@ -12,4 +12,11 @@ General information:
   * _r1_ is the function (either `GPIO_IN` or `GPIO_OUT`)
 * Outputs: none
 
+### gpio_output:
+* Toggle a pin's output
+* Inputs:
+  * _r0_ is the pin number
+  * _r1_ is the state (1:set, 0:clr)
+* Outputs: none
+
 ## Status: Planned
