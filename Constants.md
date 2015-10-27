@@ -15,3 +15,10 @@
 * `GPIO_LOW`: The value to switch off the pin (0 on B+, 1 on B)
 * `GPIO_IN`: The value for setting a pin to input mode (000)
 * `GPIO_OUT`: The value for setting a pin to output mode (001)
+
+## System Timer
+* `ST_BASE`: System Timer base address
+* `ST_CS`: System Timer Control/Status (=`ST_BASE`)
+* `ST_CL`: System Timer Counter (also `ST_CL0`, lower bits)
+* `ST_CL1`: Counter, higher bits
+* `ST_Cn`,: System Timer Compare n (n is 0 to 3)
