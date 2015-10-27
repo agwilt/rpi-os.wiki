@@ -1,2 +1,3 @@
-[[Functions]]
-[[Constants]]
+**Useful links**
+* [[Functions]]
+* [[Constants]]
