@@ -1,1 +1,1 @@
-TODO: Make useful footer
+[[Home]] | [[Constants]] | [[Functions]]
