@@ -1,6 +1,7 @@
 ## Status: Completed
 
-Nothing here, sorry. Just `_start`
+### gpio_baseaddress:
+* Puts GPIO_BASE in r0
 
 ## Status: Planned
 
