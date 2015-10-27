@@ -8,3 +8,4 @@
 * `GPIO_OUT`: The value for setting a pin to output mode (001)
 * `GPSET0`: The Base address for setting pin outputs
 * `LED_OK`: The pin controlling the OK LED
+* `LED_PWR`: The pin controlling the PWR LED
