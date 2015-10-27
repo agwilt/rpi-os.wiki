@@ -1,3 +1,8 @@
+General information:
+* r0 and r1 are outputs
+* r0 .. r3 are arguments
+* r4 .. r12 are preserved
+
 ## Status: Completed
 
 ### gpio_set_function:
