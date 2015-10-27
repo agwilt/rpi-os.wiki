@@ -5,18 +5,25 @@ General information:
 
 ## Status: Completed
 
-### gpio_set_function:
+### GPIO
+**`gpio_set_function`:**
 * Select function for a GPIO pin
 * Inputs:
   * _r0_ is the pin number
   * _r1_ is the function (either `GPIO_IN` or `GPIO_OUT`)
 * Outputs: none
 
-### gpio_output:
+**`gpio_output`:**
 * Toggle a pin's output
 * Inputs:
   * _r0_ is the pin number
   * _r1_ is the state (1:set, 0:clr)
 * Outputs: none
+
+### Misc
+**`sleep`:**
+* Wait for a bit.
+* Inputs:
+  * _r0_ is the number to count down from (TODO: change this to seconds)
 
 ## Status: Planned
