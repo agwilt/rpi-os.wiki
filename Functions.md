@@ -31,7 +31,7 @@ General information:
 * Registers not conserved: _r0_, _r1_, _r2_, _r3_
 
 ### System Timer
-**`sleep`:**
+**`st_sleep`:**
 * Wait for _r0_ microseconds
 * Inputs:
   * _r0_ is the number of microseconds to sleep
