@@ -36,5 +36,11 @@ General information:
 * Inputs:
   * _r0_ is the number to count down from (TODO: change this to seconds)
 
+**`st_get_timestamp`:**
+* Get the current timestamp (from ST_CS) and put it in r0 and r1
+* Inputs: none
+* Outputs: timestamp in r0 and r1
+* Registers not conserved: _r0_, _r1_
+
 ## Status: Planned
 * A better sleep function that sleeps for *n* microseconds
