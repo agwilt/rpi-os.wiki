@@ -10,7 +10,7 @@ General information:
 * Blink a pin for a given duration
 * Inputs:
   * _r0_ is the pin number
-  * _r1_ is the duration (will be in useconds once `sleep` is done properly)
+  * _r1_ is the duration in microseconds
 * Outputs: none
 * Registers not conserved: _r0_, _r1_, _r2_, _r3_
 
@@ -32,9 +32,10 @@ General information:
 
 ### System Timer
 **`sleep`:**
-* Wait for a bit.
+* Wait for _r0_ microseconds
 * Inputs:
-  * _r0_ is the number to count down from (TODO: change this to seconds)
+  * _r0_ is the number of microseconds to sleep
+* Registers not conserved: _r0_, _r1_, _r2_
 
 **`st_get_timestamp`:**
 * Get the current timestamp (from ST_CS) and put it in r0 and r1
@@ -43,4 +44,3 @@ General information:
 * Registers not conserved: _r0_, _r1_
 
 ## Status: Planned
-* A better sleep function that sleeps for *n* microseconds
