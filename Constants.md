@@ -6,6 +6,7 @@
 * `GPCLR0`: The Base address for clearing pin outputs
 
 ### Pins
+* `LED_ACT`: Alias for `LED_OK`
 * `LED_OK`: The pin controlling the OK LED
 * `LED_PWR`: The pin controlling the PWR LED
 * `GPIO_MAX_PIN`: The highest pin number
